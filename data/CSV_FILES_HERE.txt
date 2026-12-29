@@ -1,0 +1,11 @@
+Copy the six CSVs into this folder. movies.db is created by notebook 01.
+
+Assumed columns:
+movies.csv        movie_id, title, release_date, budget, revenue, runtime, popularity, vote_average, vote_count, original_language
+genres.csv        genre_id, genre_name
+movie_genres.csv  movie_id, genre_id
+cast.csv          movie_id, person_id, name
+crew.csv          movie_id, person_id, name, job
+keywords.csv      movie_id, keyword
+
+
